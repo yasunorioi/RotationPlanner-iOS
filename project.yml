@@ -1,0 +1,70 @@
+name: LotManager
+options:
+  bundleIdPrefix: com.lotmanager
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  groupSortPosition: top
+
+packages:
+  GRDB:
+    url: https://github.com/groue/GRDB.swift
+    from: "7.0.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+
+targets:
+  LotManager:
+    type: application
+    platform: iOS
+    sources:
+      - path: LotManager
+        excludes:
+          - "**/.gitkeep"
+      - path: Shared
+        excludes:
+          - "**/.gitkeep"
+    dependencies:
+      - package: GRDB
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: LotManager/Resources/Info.plist
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.lotmanager.farmer
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "ほ場の自動判定にGPS位置情報を使用します"
+        INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription: "ほ場の自動判定にGPS位置情報を使用します"
+        INFOPLIST_KEY_NFCReaderUsageDescription: "JA引渡し時のNFCタッチに使用します"
+        INFOPLIST_KEY_NSNearbyInteractionUsageDescription: "AirTagの近接検知に使用します"
+    entitlements:
+      path: LotManager/Resources/LotManager.entitlements
+      properties:
+        com.apple.developer.nfc.readersession.formats:
+          - TAG
+
+  LotManagerJA:
+    type: application
+    platform: iOS
+    sources:
+      - path: LotManagerJA
+        excludes:
+          - "**/.gitkeep"
+      - path: Shared
+        excludes:
+          - "**/.gitkeep"
+    dependencies:
+      - package: GRDB
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: LotManagerJA/Resources/Info.plist
+        TARGETED_DEVICE_FAMILY: "2"
+        PRODUCT_BUNDLE_IDENTIFIER: com.lotmanager.ja
+        INFOPLIST_KEY_NFCReaderUsageDescription: "ロット受入時のNFCタッチに使用します"
+    entitlements:
+      path: LotManagerJA/Resources/LotManagerJA.entitlements
+      properties:
+        com.apple.developer.nfc.readersession.formats:
+          - TAG

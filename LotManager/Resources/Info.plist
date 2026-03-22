@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>ほ場の自動判定にGPS位置情報を使用します</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>ほ場の自動判定にGPS位置情報を使用します</string>
+	<key>NFCReaderUsageDescription</key>
+	<string>JA引渡し時のNFCタッチに使用します</string>
+	<key>NSNearbyInteractionUsageDescription</key>
+	<string>AirTagの近接検知に使用します</string>
+</dict>
+</plist>

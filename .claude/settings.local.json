@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ssh:*)",
+      "Bash(xcodebuild -version)",
+      "Bash(xcode-select -p)",
+      "Bash(xcrun --find xcodebuild)",
+      "Bash(swift --version)",
+      "Read(//Applications/**)",
+      "Bash(mdfind \"kMDItemCFBundleIdentifier == ''com.apple.dt.Xcode''\")",
+      "Bash(brew install:*)",
+      "Bash(xcodegen generate:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(ls /Applications/Xcode*.app)",
+      "Bash(mdfind 'kMDItemCFBundleIdentifier == \"\"\"\"com.apple.dt.Xcode\"\"\"\"')",
+      "Bash(swift build:*)",
+      "Bash(sudo xcode-select:*)",
+      "Bash(xcrun simctl:*)",
+      "Bash(sudo xcodebuild:*)",
+      "Bash(plutil -p /Users/yasu/Library/Developer/Xcode/DerivedData/LotManager-eredolsxxypheycqsuofyozqkcaa/Build/Products/Debug-iphonesimulator/LotManager.app/Info.plist)"
+    ]
+  }
+}

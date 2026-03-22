@@ -1,0 +1,648 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D7DF38F5CBFE0E14D7A68AD /* LotEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6B63B055966053A7A3AF00C /* LotEvent.swift */; };
+		263EB3FC12E5C67B1A11EA7B /* NFCReaderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB7F063D628CF4F547E6BA19 /* NFCReaderService.swift */; };
+		2B084E8BAE4AFDA2511D5092 /* DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9575859A9CB780678DB68EE /* DatabaseService.swift */; };
+		305D127F0443A23DB22933D7 /* JAContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DA6147AE28ED0AE0B62E128 /* JAContentView.swift */; };
+		372CF5E9F9BDA06E994FD821 /* LotManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65C48D33DB03CDBF9CA16896 /* LotManagerApp.swift */; };
+		3FEFA42026172FC4D3CA37CC /* DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9575859A9CB780678DB68EE /* DatabaseService.swift */; };
+		444E5EF03E45CBBF229C5241 /* Timestamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAE4B349F53A0C05D305EE13 /* Timestamp.swift */; };
+		602DDF67E1C3DA352FA0C081 /* Owner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35A4D120280161ACB09B23E4 /* Owner.swift */; };
+		6A16D9F99F3C749C37B9BCBD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E901BD7E6035F1140F41F0E2 /* ContentView.swift */; };
+		816BAD3ECA235520BBAA85AB /* Owner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35A4D120280161ACB09B23E4 /* Owner.swift */; };
+		831D5160B15D76F9D4412079 /* AirTagService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0254A0951E4DDEB6F3613038 /* AirTagService.swift */; };
+		89CFB9D840956174FBB1A43F /* LotManagerJAApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102B76959083DE21D6A29631 /* LotManagerJAApp.swift */; };
+		8F0A95279C9741D7F639AC1B /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 0FCE6CB0B3C0265AC601F873 /* GRDB */; };
+		934E40ED0DB050A9822C9E3C /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4774BCF86937D348A51ED5D /* APIService.swift */; };
+		936854FFC7FC83A7633754AF /* JAReceiveViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11D1AAA69E2D8C1559051675 /* JAReceiveViewModel.swift */; };
+		985EF2F07036C007EF287A14 /* LotNDEFPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABD574AB98DB207F4DC650CD /* LotNDEFPayload.swift */; };
+		99549773A83D28E855C7D4DF /* NFCService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1DA8C65CF764E071F8AC4EE /* NFCService.swift */; };
+		9F9A2E5BC7C3B89BF52F0436 /* Truck.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1F645D9773832452CB24976 /* Truck.swift */; };
+		A1AA74C69B17D569FAA97097 /* JATerminal.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDE1BCC4F0A7A9C19447B045 /* JATerminal.swift */; };
+		A5A19EFA97F915214764A415 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = D6B19FA4FBCA81ABE2443EC8 /* GRDB */; };
+		A79AFC5ABF035263029D2891 /* LotEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6B63B055966053A7A3AF00C /* LotEvent.swift */; };
+		AA9CCB5638676071BF80F22B /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA042B9644CA84E740726863 /* LocationService.swift */; };
+		B26D01D064F7E10AC914FA28 /* LotField.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5CC436542B55B24FD1DA52C /* LotField.swift */; };
+		C041171121D20828A6907DCB /* Timestamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAE4B349F53A0C05D305EE13 /* Timestamp.swift */; };
+		C5EAA5B085CDD29A5A13B0D9 /* LotViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D473DBB4475D377FEE5B280 /* LotViewModel.swift */; };
+		C6E3E8B314BE1B5456BBB821 /* JATerminal.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDE1BCC4F0A7A9C19447B045 /* JATerminal.swift */; };
+		CDA22A607400281B98B975AE /* Lot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92D506ECFE72208FA0C5D716 /* Lot.swift */; };
+		DCC1B558E17CDA0DA655F54A /* Lot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92D506ECFE72208FA0C5D716 /* Lot.swift */; };
+		EB97342E64876CA1EBC739B7 /* LotField.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5CC436542B55B24FD1DA52C /* LotField.swift */; };
+		F1240B03E11A9C1BA07AD491 /* LotNDEFPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABD574AB98DB207F4DC650CD /* LotNDEFPayload.swift */; };
+		FF53F198CE5D9A9A91931E7F /* Truck.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1F645D9773832452CB24976 /* Truck.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0254A0951E4DDEB6F3613038 /* AirTagService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirTagService.swift; sourceTree = "<group>"; };
+		06C77A712F75013AA767FFAB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		102B76959083DE21D6A29631 /* LotManagerJAApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotManagerJAApp.swift; sourceTree = "<group>"; };
+		11D1AAA69E2D8C1559051675 /* JAReceiveViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JAReceiveViewModel.swift; sourceTree = "<group>"; };
+		1A767E8B8793AA1833C2A2ED /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2DA6147AE28ED0AE0B62E128 /* JAContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JAContentView.swift; sourceTree = "<group>"; };
+		35A4D120280161ACB09B23E4 /* Owner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Owner.swift; sourceTree = "<group>"; };
+		65C48D33DB03CDBF9CA16896 /* LotManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotManagerApp.swift; sourceTree = "<group>"; };
+		79AB5FED92B2E320890E5084 /* LotManagerJA.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LotManagerJA.entitlements; sourceTree = "<group>"; };
+		7D473DBB4475D377FEE5B280 /* LotViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotViewModel.swift; sourceTree = "<group>"; };
+		9276E70E36C85BD25C0817B3 /* LotManager.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LotManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		92D506ECFE72208FA0C5D716 /* Lot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lot.swift; sourceTree = "<group>"; };
+		ABD574AB98DB207F4DC650CD /* LotNDEFPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotNDEFPayload.swift; sourceTree = "<group>"; };
+		AE02011B57800DC27F4CB83F /* LotManager.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LotManager.entitlements; sourceTree = "<group>"; };
+		B4774BCF86937D348A51ED5D /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		BAE4B349F53A0C05D305EE13 /* Timestamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timestamp.swift; sourceTree = "<group>"; };
+		BB7F063D628CF4F547E6BA19 /* NFCReaderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCReaderService.swift; sourceTree = "<group>"; };
+		C6B63B055966053A7A3AF00C /* LotEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotEvent.swift; sourceTree = "<group>"; };
+		CA042B9644CA84E740726863 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		CDE1BCC4F0A7A9C19447B045 /* JATerminal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JATerminal.swift; sourceTree = "<group>"; };
+		D421E3234C9F1697F5DDBB78 /* LotManagerJA.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LotManagerJA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D5CC436542B55B24FD1DA52C /* LotField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotField.swift; sourceTree = "<group>"; };
+		D9575859A9CB780678DB68EE /* DatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseService.swift; sourceTree = "<group>"; };
+		E901BD7E6035F1140F41F0E2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F1DA8C65CF764E071F8AC4EE /* NFCService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCService.swift; sourceTree = "<group>"; };
+		F1F645D9773832452CB24976 /* Truck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Truck.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		452E7B679ED1BE40885D0802 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5A19EFA97F915214764A415 /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2173DF7BA6A9CA07E8F6F10 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F0A95279C9741D7F639AC1B /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		021A0036B68386EDBC621561 /* LotManagerJA */ = {
+			isa = PBXGroup;
+			children = (
+				2BB9C7B50CCC3C04A11DD4C7 /* Resources */,
+				03EA2CD53B8AC8A9697BEE75 /* Services */,
+				1259CEE54D30F06F6061101A /* ViewModels */,
+				9CB6376643CA302A401C337A /* Views */,
+				102B76959083DE21D6A29631 /* LotManagerJAApp.swift */,
+			);
+			path = LotManagerJA;
+			sourceTree = "<group>";
+		};
+		02EF9BF57DD0485A6AB9824D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1A767E8B8793AA1833C2A2ED /* Info.plist */,
+				AE02011B57800DC27F4CB83F /* LotManager.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		03EA2CD53B8AC8A9697BEE75 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB7F063D628CF4F547E6BA19 /* NFCReaderService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		0C2E31C9B162CAF934464CB3 = {
+			isa = PBXGroup;
+			children = (
+				FAA5537DC5CA6BB4B836E904 /* LotManager */,
+				021A0036B68386EDBC621561 /* LotManagerJA */,
+				1609086B11C7DF53966D015D /* Shared */,
+				73DC63138E9BB95A0CBBE9DA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		10FCA2BD9184BB9EC52089E4 /* LocationService */ = {
+			isa = PBXGroup;
+			children = (
+				CA042B9644CA84E740726863 /* LocationService.swift */,
+			);
+			path = LocationService;
+			sourceTree = "<group>";
+		};
+		1259CEE54D30F06F6061101A /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				11D1AAA69E2D8C1559051675 /* JAReceiveViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		1609086B11C7DF53966D015D /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E650325DBEEAD33DBEAEB48A /* Models */,
+				FB5BE873101B7E4B2D272B42 /* Services */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		2BB9C7B50CCC3C04A11DD4C7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				06C77A712F75013AA767FFAB /* Info.plist */,
+				79AB5FED92B2E320890E5084 /* LotManagerJA.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		2FC033809606EF0ACDED2BD8 /* AirTagService */ = {
+			isa = PBXGroup;
+			children = (
+				0254A0951E4DDEB6F3613038 /* AirTagService.swift */,
+			);
+			path = AirTagService;
+			sourceTree = "<group>";
+		};
+		5249E4429F522977458E670A /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				7D473DBB4475D377FEE5B280 /* LotViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		706CA6A3E88EB88836F9ED85 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E901BD7E6035F1140F41F0E2 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		73DC63138E9BB95A0CBBE9DA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9276E70E36C85BD25C0817B3 /* LotManager.app */,
+				D421E3234C9F1697F5DDBB78 /* LotManagerJA.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		77D3597DD63E454C79C95D22 /* APIService */ = {
+			isa = PBXGroup;
+			children = (
+				B4774BCF86937D348A51ED5D /* APIService.swift */,
+			);
+			path = APIService;
+			sourceTree = "<group>";
+		};
+		9CB6376643CA302A401C337A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2DA6147AE28ED0AE0B62E128 /* JAContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A254007C2D689418E5FAD567 /* NFCService */ = {
+			isa = PBXGroup;
+			children = (
+				F1DA8C65CF764E071F8AC4EE /* NFCService.swift */,
+			);
+			path = NFCService;
+			sourceTree = "<group>";
+		};
+		B430CF58569750454B325CA1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2FC033809606EF0ACDED2BD8 /* AirTagService */,
+				77D3597DD63E454C79C95D22 /* APIService */,
+				10FCA2BD9184BB9EC52089E4 /* LocationService */,
+				A254007C2D689418E5FAD567 /* NFCService */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E650325DBEEAD33DBEAEB48A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CDE1BCC4F0A7A9C19447B045 /* JATerminal.swift */,
+				92D506ECFE72208FA0C5D716 /* Lot.swift */,
+				C6B63B055966053A7A3AF00C /* LotEvent.swift */,
+				D5CC436542B55B24FD1DA52C /* LotField.swift */,
+				ABD574AB98DB207F4DC650CD /* LotNDEFPayload.swift */,
+				35A4D120280161ACB09B23E4 /* Owner.swift */,
+				BAE4B349F53A0C05D305EE13 /* Timestamp.swift */,
+				F1F645D9773832452CB24976 /* Truck.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FAA5537DC5CA6BB4B836E904 /* LotManager */ = {
+			isa = PBXGroup;
+			children = (
+				02EF9BF57DD0485A6AB9824D /* Resources */,
+				B430CF58569750454B325CA1 /* Services */,
+				5249E4429F522977458E670A /* ViewModels */,
+				706CA6A3E88EB88836F9ED85 /* Views */,
+				65C48D33DB03CDBF9CA16896 /* LotManagerApp.swift */,
+			);
+			path = LotManager;
+			sourceTree = "<group>";
+		};
+		FB5BE873101B7E4B2D272B42 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D9575859A9CB780678DB68EE /* DatabaseService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		65F82C78B4D6DA45A3FE0489 /* LotManager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5305FEDAF6FBEA0544F4A6FB /* Build configuration list for PBXNativeTarget "LotManager" */;
+			buildPhases = (
+				A8833854EB86D32A3DFCF9F6 /* Sources */,
+				A2173DF7BA6A9CA07E8F6F10 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LotManager;
+			packageProductDependencies = (
+				0FCE6CB0B3C0265AC601F873 /* GRDB */,
+			);
+			productName = LotManager;
+			productReference = 9276E70E36C85BD25C0817B3 /* LotManager.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B0CFFDD617D1EAEF3025118C /* LotManagerJA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D218EE4857C00B358FA3C12 /* Build configuration list for PBXNativeTarget "LotManagerJA" */;
+			buildPhases = (
+				CEF20924807B3B10E4C6B274 /* Sources */,
+				452E7B679ED1BE40885D0802 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LotManagerJA;
+			packageProductDependencies = (
+				D6B19FA4FBCA81ABE2443EC8 /* GRDB */,
+			);
+			productName = LotManagerJA;
+			productReference = D421E3234C9F1697F5DDBB78 /* LotManagerJA.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B7A598AA20C12769DD27ADB3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 1E66310597C04D66D026932B /* Build configuration list for PBXProject "LotManager" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0C2E31C9B162CAF934464CB3;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7CDAAF703D0C4E1F95D9DA2C /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 73DC63138E9BB95A0CBBE9DA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				65F82C78B4D6DA45A3FE0489 /* LotManager */,
+				B0CFFDD617D1EAEF3025118C /* LotManagerJA */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A8833854EB86D32A3DFCF9F6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				934E40ED0DB050A9822C9E3C /* APIService.swift in Sources */,
+				831D5160B15D76F9D4412079 /* AirTagService.swift in Sources */,
+				6A16D9F99F3C749C37B9BCBD /* ContentView.swift in Sources */,
+				3FEFA42026172FC4D3CA37CC /* DatabaseService.swift in Sources */,
+				A1AA74C69B17D569FAA97097 /* JATerminal.swift in Sources */,
+				AA9CCB5638676071BF80F22B /* LocationService.swift in Sources */,
+				DCC1B558E17CDA0DA655F54A /* Lot.swift in Sources */,
+				1D7DF38F5CBFE0E14D7A68AD /* LotEvent.swift in Sources */,
+				EB97342E64876CA1EBC739B7 /* LotField.swift in Sources */,
+				372CF5E9F9BDA06E994FD821 /* LotManagerApp.swift in Sources */,
+				F1240B03E11A9C1BA07AD491 /* LotNDEFPayload.swift in Sources */,
+				C5EAA5B085CDD29A5A13B0D9 /* LotViewModel.swift in Sources */,
+				99549773A83D28E855C7D4DF /* NFCService.swift in Sources */,
+				602DDF67E1C3DA352FA0C081 /* Owner.swift in Sources */,
+				C041171121D20828A6907DCB /* Timestamp.swift in Sources */,
+				FF53F198CE5D9A9A91931E7F /* Truck.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEF20924807B3B10E4C6B274 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B084E8BAE4AFDA2511D5092 /* DatabaseService.swift in Sources */,
+				305D127F0443A23DB22933D7 /* JAContentView.swift in Sources */,
+				936854FFC7FC83A7633754AF /* JAReceiveViewModel.swift in Sources */,
+				C6E3E8B314BE1B5456BBB821 /* JATerminal.swift in Sources */,
+				CDA22A607400281B98B975AE /* Lot.swift in Sources */,
+				A79AFC5ABF035263029D2891 /* LotEvent.swift in Sources */,
+				B26D01D064F7E10AC914FA28 /* LotField.swift in Sources */,
+				89CFB9D840956174FBB1A43F /* LotManagerJAApp.swift in Sources */,
+				985EF2F07036C007EF287A14 /* LotNDEFPayload.swift in Sources */,
+				263EB3FC12E5C67B1A11EA7B /* NFCReaderService.swift in Sources */,
+				816BAD3ECA235520BBAA85AB /* Owner.swift in Sources */,
+				444E5EF03E45CBBF229C5241 /* Timestamp.swift in Sources */,
+				9F9A2E5BC7C3B89BF52F0436 /* Truck.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		634D4C0B89795E9014976AF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		9D4FD58D2D6609424C6AF275 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LotManagerJA/Resources/LotManagerJA.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LotManagerJA/Resources/Info.plist;
+				INFOPLIST_KEY_NFCReaderUsageDescription = "ロット受入時のNFCタッチに使用します";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lotmanager.ja;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		AEE34EA39C7811953B43F0E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LotManagerJA/Resources/LotManagerJA.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LotManagerJA/Resources/Info.plist;
+				INFOPLIST_KEY_NFCReaderUsageDescription = "ロット受入時のNFCタッチに使用します";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lotmanager.ja;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		C0F21C985A6A35F4622054F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LotManager/Resources/LotManager.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LotManager/Resources/Info.plist;
+				INFOPLIST_KEY_NFCReaderUsageDescription = "JA引渡し時のNFCタッチに使用します";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "ほ場の自動判定にGPS位置情報を使用します";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "ほ場の自動判定にGPS位置情報を使用します";
+				INFOPLIST_KEY_NSNearbyInteractionUsageDescription = "AirTagの近接検知に使用します";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lotmanager.farmer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DD3F74172B8FFD06994B227B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LotManager/Resources/LotManager.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LotManager/Resources/Info.plist;
+				INFOPLIST_KEY_NFCReaderUsageDescription = "JA引渡し時のNFCタッチに使用します";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "ほ場の自動判定にGPS位置情報を使用します";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "ほ場の自動判定にGPS位置情報を使用します";
+				INFOPLIST_KEY_NSNearbyInteractionUsageDescription = "AirTagの近接検知に使用します";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lotmanager.farmer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FCE7910A156FA3FFDD54C9D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1E66310597C04D66D026932B /* Build configuration list for PBXProject "LotManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				634D4C0B89795E9014976AF3 /* Debug */,
+				FCE7910A156FA3FFDD54C9D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3D218EE4857C00B358FA3C12 /* Build configuration list for PBXNativeTarget "LotManagerJA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D4FD58D2D6609424C6AF275 /* Debug */,
+				AEE34EA39C7811953B43F0E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5305FEDAF6FBEA0544F4A6FB /* Build configuration list for PBXNativeTarget "LotManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0F21C985A6A35F4622054F2 /* Debug */,
+				DD3F74172B8FFD06994B227B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7CDAAF703D0C4E1F95D9DA2C /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0FCE6CB0B3C0265AC601F873 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7CDAAF703D0C4E1F95D9DA2C /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+		D6B19FA4FBCA81ABE2443EC8 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7CDAAF703D0C4E1F95D9DA2C /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B7A598AA20C12769DD27ADB3 /* Project object */;
+}
